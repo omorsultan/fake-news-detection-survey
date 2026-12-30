@@ -13,6 +13,8 @@
 - Settings as in the authors' `run.sh`: 3 epochs for 16 and 32 training articles, 5 epochs for 64 and 128, 20 runs per setting.
 - No API key or paid service was used.
 
+TODO (you): keep this paragraph only if you ran on CPU. No GPU was available, so we ran a subset: PolitiFact with 16 and 32 training articles, 5 runs each instead of 20. The 64 and 128 settings were not run. Our means are therefore less precise than the paper's, and CPU random number generation and arithmetic differ from a GPU's.
+
 ## Environment
 
 TODO (you): copy the values from `env_info.txt`.
@@ -20,7 +22,7 @@ TODO (you): copy the values from `env_info.txt`.
 | Item | Value |
 |---|---|
 | Platform | Google Colab |
-| GPU | |
+| GPU (or "none, CPU") | |
 | Python | |
 | torch | |
 | transformers | |
@@ -32,7 +34,9 @@ The authors' README lists Python 3.7, torch 1.8.0 and transformers 4.13.0, which
 
 TODO (you): copy from `changes_log.txt`. Expected: the `AdamW` import from `torch.optim`, one `tokenizer.encode_plus(...)` call replaced by `tokenizer(...)`, and one `pad_to_max_length` argument replaced by `padding="max_length"`.
 
-## Results (mean over 20 runs)
+## Results
+
+TODO (you): state the number of runs per setting, and write "not run" in rows you skipped.
 
 TODO (you): copy from `results_table.csv`.
 
